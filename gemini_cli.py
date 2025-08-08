@@ -1,3 +1,9 @@
+python#!/usr/bin/env python3
+"""
+Simple Gemini CLI Tool
+Gemini CLIツール - Cursor開発環境用
+"""
+
 import google.generativeai as genai 
 import os 
 import sys 
